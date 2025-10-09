@@ -21,17 +21,18 @@ const GeneratePrayer = () => {
         <section>
             <div className="mt-12 max-w-2xl mx-auto">
                 <form action={action} className="pt-4">
-                    <Card>
+                    <Card className="px-2">
                         <h2 className="mx-auto text-2xl lg:text-4xl mb-4">Generate Your Prayer</h2>
                         <input type="hidden" name="inspiration" value={inspiration}/>
-                        <ToggleGroup className="mx-auto" type="single" variant="outline" value={inspiration}
+                        <ToggleGroup className="mx-auto w-full max-w-md" type="single" variant="outline"
+                                     value={inspiration}
                                      onValueChange={(value: 'denomination' | 'churchFather') => setInspiration(value)}>
                             <ToggleGroupItem value="denomination" id="d"
-                                             className="font-bold uppercase flex items-center py-4 px-6"><span
-                                className="text-2xl">⛪</span> Denomination</ToggleGroupItem>
+                                             className="font-bold uppercase flex items-center py-4 px-3 flex-1 text-sm"><span
+                                className="text-xl mr-1">⛪</span> Denomination</ToggleGroupItem>
                             <ToggleGroupItem value="churchFather" id="cf"
-                                             className="font-bold uppercase flex items-center py-4 px-6"><span
-                                className="text-2xl">🤴</span>Church
+                                             className="font-bold uppercase flex items-center py-4 px-3 flex-1 text-sm"><span
+                                className="text-xl mr-1">🤴</span>Church
                                 Fathers</ToggleGroupItem>
                         </ToggleGroup>
                         <div className="my-2 flex justify-center">
@@ -71,7 +72,7 @@ const GeneratePrayer = () => {
                     <Input type="text" name="prayerRequest" placeholder="Enter what you would like to pray for"
                            className="my-6 py-8" required/>
                     <Button size="lg" type="submit"
-                            className="block mx-auto flex gap-2 items-center text-lg py-4">Generate <span
+                            className="block mx-auto flex gap-2 items-center text-lg py-4 bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white shadow-lg">Generate <span
                         className="text-2xl">✏️</span></Button>
                 </form>
             </div>
